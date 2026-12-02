@@ -416,11 +416,34 @@ main {
   object-fit: cover;
 }
 
+/* Full-bleed intro banner, matching the hero. */
 .scene-banner {
-  max-width: 720px;
-  margin: 0 auto;
   padding: 32px 0;
   overflow: hidden;
+}
+
+.scene-banner .slider {
+  aspect-ratio: 16 / 9;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.scene-banner .slider-slide > * {
+  border-radius: 0;
+}
+
+.section.intro-head {
+  padding-bottom: 0;
+}
+
+.section.intro-highlights {
+  padding-top: 0;
+}
+
+@media (max-width: 639px) {
+  .scene-banner .slider {
+    aspect-ratio: 4 / 3;
+  }
 }
 
 .section-title {

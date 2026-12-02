@@ -99,15 +99,16 @@ export default function HomePage() {
         <div className="scroll-hint" aria-hidden="true" />
       </HeroBackground>
 
-      <section className="section container">
+      <section className="section container intro-head">
         <Reveal>
           <AnimatedTitle>{t.home.introTitle}</AnimatedTitle>
           <p className="lead section-lead">{t.home.introBody}</p>
         </Reveal>
-        <ParallaxReveal className="scene-banner">
-          <PhotoSlider slides={introSlides} />
-        </ParallaxReveal>
-
+      </section>
+      <ParallaxReveal className="scene-banner">
+        <PhotoSlider slides={introSlides} />
+      </ParallaxReveal>
+      <section className="section container intro-highlights">
         <div className="grid-3">
           {t.home.highlights.map((item, index) => (
             <Reveal key={item.title} delay={index * 0.1} className="card">
