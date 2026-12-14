@@ -40,7 +40,7 @@ const ro = {
   },
   home: {
     heroTitle: 'NUVIO',
-    heroSubtitle: 'Aer curat și priveliști sălbatice de munte, aproape de centrul satului. Un refugiu pentru weekend sau vacanță.',
+    heroSubtitle: 'Aer curat și priveliști sălbatice de munte, la doar 1h10min de Cluj. Un refugiu pentru weekend sau vacanță.',
     seeTariffs: 'Vezi tarifele',
     introTitle: 'Bine ai venit la NUVIO',
     introBody:
@@ -141,7 +141,7 @@ const en: Dict = {
   },
   home: {
     heroTitle: 'NUVIO',
-    heroSubtitle: 'Clean air and wild mountain views, close to the village centre. A retreat for a weekend or a holiday.',
+    heroSubtitle: 'Clean air and wild mountain views, just 1h10min from Cluj. A retreat for a weekend or a holiday.',
     seeTariffs: 'See tariffs',
     introTitle: 'Welcome to NUVIO',
     introBody:
@@ -240,7 +240,7 @@ const hu: Dict = {
   },
   home: {
     heroTitle: 'NUVIO',
-    heroSubtitle: 'Tiszta levegő és vad hegyi panoráma, a falu központja közelében. Menedék hétvégére vagy nyaralásra.',
+    heroSubtitle: 'Tiszta levegő és vad hegyi panoráma, mindössze 1 óra 10 percre Kolozsvártól. Menedék hétvégére vagy nyaralásra.',
     seeTariffs: 'Árak megtekintése',
     introTitle: 'Üdvözöljük a NUVIO-ban',
     introBody:
