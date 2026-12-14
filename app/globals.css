@@ -1,13 +1,14 @@
 :root {
-  --forest: #1f3a2e;
-  --pine: #2f5d46;
-  --mist: #f4f7f5;
-  --paper: #ffffff;
-  --ink: #1d2623;
-  --muted: #5b6b64;
+  --paper: #050806;
+  --forest: #0d2119;
+  --pine: #163a2c;
+  --mist: #101b16;
+  --ink: #e4e9e6;
+  --heading: #f3f0e8;
+  --muted: #97a69e;
   --accent: #c9893b;
   --radius: 14px;
-  --shadow: 0 10px 30px rgba(20, 40, 30, 0.12);
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
   --header-h: 64px;
 }
 
@@ -39,7 +40,7 @@ h2,
 h3 {
   line-height: 1.2;
   margin: 0 0 0.5em;
-  color: var(--forest);
+  color: var(--heading);
 }
 
 h1 {
@@ -60,7 +61,7 @@ p {
 }
 
 a {
-  color: var(--pine);
+  color: var(--accent);
 }
 
 .container {
@@ -93,9 +94,9 @@ a {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(255, 255, 255, 0.94);
+  background: rgba(5, 8, 6, 0.94);
   backdrop-filter: blur(8px);
-  border-bottom: 1px solid rgba(31, 58, 46, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   transition: background-color 0.4s ease, border-color 0.4s ease;
 }
 
@@ -110,7 +111,7 @@ a {
 .brand {
   font-weight: 700;
   letter-spacing: 0.18em;
-  color: var(--forest);
+  color: var(--heading);
   text-decoration: none;
   font-size: 1.2rem;
 }
@@ -123,7 +124,7 @@ a {
 
 .lang-switch {
   display: flex;
-  border: 1px solid rgba(31, 58, 46, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: 999px;
   overflow: hidden;
 }
@@ -134,13 +135,13 @@ a {
   padding: 6px 10px;
   font-size: 0.75rem;
   font-weight: 600;
-  color: var(--forest);
+  color: var(--heading);
   cursor: pointer;
 }
 
 .lang-btn.active {
-  background: var(--forest);
-  color: #fff;
+  background: var(--heading);
+  color: var(--paper);
 }
 
 .menu-toggle {
@@ -161,7 +162,7 @@ a {
   display: block;
   width: 24px;
   height: 2px;
-  background: var(--forest);
+  background: var(--heading);
   border-radius: 2px;
   transition: transform 0.3s ease, opacity 0.3s ease;
 }
@@ -193,7 +194,7 @@ a {
   overflow-y: auto;
   background:
     radial-gradient(circle at 25% 15%, rgba(201, 137, 59, 0.22), transparent 45%),
-    linear-gradient(180deg, #2f5d46 0%, #1f3a2e 60%, #132820 100%);
+    linear-gradient(180deg, #163a2c 0%, #0d2119 60%, #050806 100%);
 }
 
 .menu-overlay ul {
@@ -249,7 +250,7 @@ a {
 }
 
 .nav-link {
-  color: var(--forest);
+  color: var(--heading);
   text-decoration: none;
   font-weight: 500;
   padding: 6px 2px;
@@ -314,8 +315,8 @@ main {
 }
 
 .btn-outline {
-  border-color: var(--forest);
-  color: var(--forest);
+  border-color: var(--heading);
+  color: var(--heading);
 }
 
 /* Hero */
@@ -564,9 +565,10 @@ main {
   gap: 12px;
   padding: 16px;
   border-radius: 14px;
-  background: #fff;
-  color: #1d1d1b;
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+  background: var(--mist);
+  color: var(--ink);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
   font-size: 0.9rem;
   line-height: 1.5;
 }
@@ -584,8 +586,8 @@ main {
   padding: 10px 18px;
   border: 0;
   border-radius: 999px;
-  background: #1d1d1b;
-  color: #fff;
+  background: var(--heading);
+  color: var(--paper);
   font: inherit;
   font-weight: 600;
   cursor: pointer;
@@ -790,7 +792,7 @@ main {
   justify-content: space-between;
   gap: 12px;
   padding: 6px 0;
-  border-bottom: 1px dashed rgba(31, 58, 46, 0.15);
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.12);
 }
 
 .tariff-row:last-child {
@@ -798,7 +800,7 @@ main {
 }
 
 .tariff-row strong {
-  color: var(--forest);
+  color: var(--heading);
 }
 
 .tariff-table-wrap {
@@ -808,7 +810,7 @@ main {
 .tariff-table {
   width: 100%;
   border-collapse: collapse;
-  background: #fff;
+  background: var(--mist);
   box-shadow: var(--shadow);
   border-radius: var(--radius);
   overflow: hidden;
@@ -818,7 +820,7 @@ main {
 .tariff-table td {
   padding: 16px 20px;
   text-align: left;
-  border-bottom: 1px solid rgba(31, 58, 46, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .tariff-table th {
@@ -830,7 +832,7 @@ main {
 .tariff-table td.price {
   font-size: 1.3rem;
   font-weight: 700;
-  color: var(--forest);
+  color: var(--heading);
 }
 
 .tariff-table td.price span {
@@ -883,7 +885,7 @@ main {
   aspect-ratio: 4 / 3;
   border-radius: 12px;
   overflow: hidden;
-  background: linear-gradient(135deg, #cfe0d6, #8fb3a0);
+  background: linear-gradient(135deg, #163a2c, #0d2119);
   margin: 0;
 }
 
@@ -920,7 +922,7 @@ main {
 .contact-item .value {
   font-size: 1.2rem;
   font-weight: 600;
-  color: var(--forest);
+  color: var(--heading);
   text-decoration: none;
 }
 

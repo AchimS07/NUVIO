@@ -63,7 +63,7 @@ export default function HomePage() {
           // eslint-disable-next-line @next/next/no-img-element
           <img key={`${index}-${src}`} className="scene-photo" src={src} alt="NUVIO" />
         ))
-      : [<CabinIllustration key="illustration" variant="day" />];
+      : [<CabinIllustration key="illustration" variant="dusk" />];
 
   return (
     <>
