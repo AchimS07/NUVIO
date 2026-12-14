@@ -6,6 +6,7 @@ import { useSiteData } from '@/lib/useSiteData';
 import { phoneHref } from '@/lib/content';
 
 const SOCIAL = ['Instagram', 'Facebook', 'TikTok'] as const;
+const INSTAGRAM_URL = 'https://www.instagram.com/nuvio.maguri';
 
 const LEGAL_LINKS = [
   { href: '/terms', key: 'terms' },
@@ -64,11 +65,25 @@ export default function SiteFooter() {
           </a>
           <p className="muted">{content.address}</p>
           <div className="footer-social">
-            {SOCIAL.map((name) => (
-              <span key={name} className="social-btn" aria-label={name} title={name}>
-                <SocialIcon name={name} />
-              </span>
-            ))}
+            {SOCIAL.map((name) =>
+              name === 'Instagram' ? (
+                <a
+                  key={name}
+                  className="social-btn"
+                  href={INSTAGRAM_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={name}
+                  title={name}
+                >
+                  <SocialIcon name={name} />
+                </a>
+              ) : (
+                <span key={name} className="social-btn" aria-label={name} title={name}>
+                  <SocialIcon name={name} />
+                </span>
+              ),
+            )}
           </div>
         </div>
 

@@ -648,6 +648,10 @@ main {
   margin-top: 28px;
 }
 
+.hero-actions .btn-primary {
+  gap: 8px;
+}
+
 .scroll-hint {
   position: absolute;
   bottom: 18px;
