@@ -40,14 +40,14 @@ const ro = {
   },
   home: {
     heroTitle: 'NUVIO',
-    heroSubtitle: 'Liniște, aer curat și priveliști de munte. Un refugiu pentru weekend sau vacanță.',
+    heroSubtitle: 'Aer curat și priveliști sălbatice de munte, aproape de centrul orașului. Un refugiu pentru weekend sau vacanță.',
     seeTariffs: 'Vezi tarifele',
     introTitle: 'Bine ai venit la NUVIO',
     introBody:
-      'Cabana noastră te așteaptă într-un loc retras, departe de agitația orașului. Rezervările se fac direct, telefonic.',
+      'Cabana noastră este aproape de centrul orașului, dar se deschide spre o priveliște largă și sălbatică asupra munților. Nimic nu îți blochează vederea, nici copacii. Rezervările se fac direct, telefonic.',
     highlights: [
-      { title: 'Liniște', body: 'Un loc retras, perfect pentru a te deconecta și a te reîncărca.' },
-      { title: 'Natură', body: 'Drumeții, aer curat și priveliști spectaculoase chiar de la ușă.' },
+      { title: 'Aproape de oraș', body: 'Acces ușor și centrul orașului la câțiva pași de drum, cu peisajul în jurul tău.' },
+      { title: 'Natură', body: 'Priveliști sălbatice și nestingherite, aer curat și drumeții chiar de la ușă.' },
       { title: 'Confort', body: 'Spații calde și primitoare, pregătite pentru familie sau prieteni.' },
     ],
     ctaTitle: 'Gata să rezervi?',
@@ -86,7 +86,7 @@ const ro = {
     amenitiesTitle: 'Facilități',
     amenities: ['Încălzire', 'Bucătărie complet dotată', 'Wi-Fi', 'Parcare', 'Terasă cu priveliște', 'Foc de tabără'],
     locationTitle: 'Locație',
-    locationBody: 'Cabana se află într-un loc liniștit, cu acces ușor și priveliști spre munte.',
+    locationBody: 'Cabana se află aproape de centrul orașului, cu acces ușor și o priveliște sălbatică spre munte, nestingherită de copaci.',
   },
   contact: {
     title: 'Contact',
@@ -141,14 +141,14 @@ const en: Dict = {
   },
   home: {
     heroTitle: 'NUVIO',
-    heroSubtitle: 'Quiet, fresh air and mountain views. A retreat for a weekend or a holiday.',
+    heroSubtitle: 'Clean air and wild mountain views, close to the town centre. A retreat for a weekend or a holiday.',
     seeTariffs: 'See tariffs',
     introTitle: 'Welcome to NUVIO',
     introBody:
-      'Our cabin awaits you in a secluded place, far from the noise of the city. Bookings are made directly, by phone.',
+      'Our cabin is close to the town centre, yet it opens onto a wide, wild view of the mountains. Nothing blocks the view, not even trees. Bookings are made directly, by phone.',
     highlights: [
-      { title: 'Quiet', body: 'A secluded place, perfect for switching off and recharging.' },
-      { title: 'Nature', body: 'Hikes, clean air and spectacular views right from the door.' },
+      { title: 'Close to town', body: 'Easy access and the town centre nearby, with the landscape all around you.' },
+      { title: 'Nature', body: 'Wild, unobstructed views and clean air, with hikes right from the door.' },
       { title: 'Comfort', body: 'Warm, welcoming spaces ready for family or friends.' },
     ],
     ctaTitle: 'Ready to book?',
@@ -187,7 +187,7 @@ const en: Dict = {
     amenitiesTitle: 'Amenities',
     amenities: ['Heating', 'Fully equipped kitchen', 'Wi-Fi', 'Parking', 'Terrace with a view', 'Campfire'],
     locationTitle: 'Location',
-    locationBody: 'The cabin is in a quiet spot, with easy access and views of the mountains.',
+    locationBody: 'The cabin is close to the town centre, with easy access and a wild, unobstructed view of the mountains.',
   },
   contact: {
     title: 'Contact',
@@ -240,14 +240,14 @@ const hu: Dict = {
   },
   home: {
     heroTitle: 'NUVIO',
-    heroSubtitle: 'Csend, friss levegő és hegyi panoráma. Menedék hétvégére vagy nyaralásra.',
+    heroSubtitle: 'Tiszta levegő és vad hegyi panoráma, a városközpont közelében. Menedék hétvégére vagy nyaralásra.',
     seeTariffs: 'Árak megtekintése',
     introTitle: 'Üdvözöljük a NUVIO-ban',
     introBody:
-      'Faházunk egy elszigetelt helyen vár, távol a város zajától. A foglalás közvetlenül, telefonon történik.',
+      'Faházunk a városközpont közelében található, mégis széles, vad panorámára nyílik a hegyek felé. Semmi nem takarja a kilátást, még fa sem. A foglalás közvetlenül, telefonon történik.',
     highlights: [
-      { title: 'Csend', body: 'Elszigetelt hely, tökéletes a kikapcsolódáshoz és feltöltődéshez.' },
-      { title: 'Természet', body: 'Túrázás, tiszta levegő és látványos panoráma közvetlenül az ajtónál.' },
+      { title: 'Város közelben', body: 'Könnyű megközelítés, a városközpont közel van, a táj pedig körülötted.' },
+      { title: 'Természet', body: 'Vad, akadálytalan kilátás és tiszta levegő, túrázás közvetlenül az ajtónál.' },
       { title: 'Kényelem', body: 'Meleg, barátságos terek családnak vagy barátoknak.' },
     ],
     ctaTitle: 'Készen áll a foglalásra?',
@@ -286,7 +286,7 @@ const hu: Dict = {
     amenitiesTitle: 'Felszereltség',
     amenities: ['Fűtés', 'Teljesen felszerelt konyha', 'Wi-Fi', 'Parkolás', 'Teraszkilátás', 'Tábortűz'],
     locationTitle: 'Helyszín',
-    locationBody: 'A faház egy csendes helyen található, könnyű megközelítéssel és hegyi panorámával.',
+    locationBody: 'A faház a városközpont közelében, könnyű megközelítéssel áll, vad, akadálytalan hegyi panorámával.',
   },
   contact: {
     title: 'Kapcsolat',
