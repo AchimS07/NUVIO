@@ -43,19 +43,6 @@ export default function SiteHeader() {
           NUVIO
         </Link>
 
-        <nav className="desktop-nav" aria-label="Main">
-          {NAV.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              className={isActive(item.href) ? 'nav-link active' : 'nav-link'}
-              aria-current={isActive(item.href) ? 'page' : undefined}
-            >
-              {t.nav[item.key]}
-            </Link>
-          ))}
-        </nav>
-
         <div className="header-tools">
           <div className="lang-switch" role="group" aria-label={t.common.language}>
             {LOCALES.map((code) => (
