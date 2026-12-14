@@ -1,7 +1,8 @@
 'use client';
 
-import LegalPlaceholder from '@/components/LegalPlaceholder';
+import LegalDocumentPage from '@/components/LegalDocumentPage';
+import { PAYMENT } from '@/lib/legalPayment';
 
 export default function PaymentPage() {
-  return <LegalPlaceholder titleKey="payment" />;
+  return <LegalDocumentPage titleKey="payment" docs={PAYMENT} />;
 }

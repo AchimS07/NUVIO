@@ -1,7 +1,8 @@
 'use client';
 
-import LegalPlaceholder from '@/components/LegalPlaceholder';
+import LegalDocumentPage from '@/components/LegalDocumentPage';
+import { CANCELLATION } from '@/lib/legalCancellation';
 
 export default function CancellationPage() {
-  return <LegalPlaceholder titleKey="cancellation" />;
+  return <LegalDocumentPage titleKey="cancellation" docs={CANCELLATION} />;
 }
