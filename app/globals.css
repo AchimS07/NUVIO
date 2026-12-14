@@ -836,16 +836,18 @@ main {
 }
 
 .amenities li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   background: var(--mist);
   border-radius: 10px;
   padding: 12px 14px;
   font-size: 0.95rem;
 }
 
-.amenities li::before {
-  content: '✓ ';
+.amenity-icon {
+  flex-shrink: 0;
   color: var(--accent);
-  font-weight: 700;
 }
 
 .gallery {
