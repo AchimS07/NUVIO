@@ -39,8 +39,9 @@ export default function SiteHeader() {
     <>
     <header className={open ? 'site-header menu-open' : 'site-header'}>
       <div className="container header-inner">
-        <Link href="/" className="brand" onClick={close}>
-          NUVIO
+        <Link href="/" className="brand" onClick={close} aria-label="NUVIO Măguri">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img className="brand-logo" src="/images/logo.png" alt="" aria-hidden="true" />
         </Link>
 
         <div className="header-tools">

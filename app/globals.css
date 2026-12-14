@@ -114,6 +114,20 @@ a {
   color: var(--heading);
   text-decoration: none;
   font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+}
+
+.brand-logo {
+  display: block;
+  height: 40px;
+  width: auto;
+}
+
+@media (min-width: 768px) {
+  .brand-logo {
+    height: 48px;
+  }
 }
 
 .header-tools {
@@ -924,6 +938,10 @@ main {
   color: #fff;
   display: block;
   margin-bottom: 6px;
+}
+
+.site-footer .brand-logo {
+  height: 56px;
 }
 
 .site-footer .muted {

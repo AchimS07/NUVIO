@@ -52,7 +52,10 @@ export default function SiteFooter() {
     <footer className="site-footer">
       <div className="container footer-inner">
         <div>
-          <p className="brand">NUVIO</p>
+          <p className="brand">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img className="brand-logo" src="/images/logo.png" alt="NUVIO Măguri" />
+          </p>
           <p className="muted">{t.footer.tagline}</p>
         </div>
 
