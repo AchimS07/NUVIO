@@ -1,6 +1,7 @@
 'use client';
 
 import Reveal from '@/components/Reveal';
+import PhoneIcon from '@/components/PhoneIcon';
 import { phoneHref } from '@/lib/content';
 import { useI18n } from '@/lib/i18n';
 import { useSiteData } from '@/lib/useSiteData';
@@ -40,6 +41,7 @@ export default function ContactPage() {
             </div>
             <p className="muted">{t.contact.bookNote}</p>
             <a className="btn btn-primary" href={phoneHref(content.phone)}>
+              <PhoneIcon />
               {t.common.callToBook}
             </a>
           </Reveal>
