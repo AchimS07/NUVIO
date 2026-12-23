@@ -7,6 +7,7 @@ import SiteHeader from './SiteHeader';
 import SiteFooter from './SiteFooter';
 import WhatsAppButton from './WhatsAppButton';
 import CookieBanner from './CookieBanner';
+import SiteAnalytics from './SiteAnalytics';
 
 // Client-side wrapper so the root layout can stay a server component.
 export default function ClientShell({ children }: { children: ReactNode }) {
@@ -18,6 +19,7 @@ export default function ClientShell({ children }: { children: ReactNode }) {
         <SiteFooter />
         <WhatsAppButton />
         <CookieBanner />
+        <SiteAnalytics />
       </MotionConfig>
     </I18nProvider>
   );

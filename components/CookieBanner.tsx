@@ -3,8 +3,7 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { useI18n } from '@/lib/i18n';
-
-export const CONSENT_STORAGE_KEY = 'nuvio-cookie-consent';
+import { CONSENT_STORAGE_KEY, startMonitoring } from '@/lib/analytics';
 
 export default function CookieBanner() {
   const { t } = useI18n();
@@ -26,6 +25,7 @@ export default function CookieBanner() {
       // Storage may be blocked; hide the banner for this visit anyway.
     }
     setVisible(false);
+    startMonitoring();
   };
 
   if (!visible) return null;

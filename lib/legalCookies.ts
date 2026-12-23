@@ -21,7 +21,8 @@ export const COOKIES: Record<Locale, LegalDocument> = {
           'Preferința de limbă: site-ul reține limba aleasă (română, engleză sau maghiară) în spațiul de stocare locală al browserului, sub cheia nuvio-locale. Această valoare rămâne pe dispozitivul dumneavoastră și nu este trimisă către noi.',
           'Bannerul de cookie-uri: după ce apăsați „Am înțeles”, această alegere se salvează în spațiul de stocare locală, sub cheia nuvio-cookie-consent, ca bannerul să nu mai apară la fiecare vizită.',
           'Harta Google: pagina Contact afișează o hartă Google Maps. La încărcarea hărții, Google poate plasa propriile cookie-uri, conform politicii sale de confidențialitate.',
-          'Conținutul site-ului: fotografiile, tarifele și datele de contact sunt încărcate din Firebase, un serviciu Google. Firebase este folosit pentru livrarea conținutului, nu pentru urmărirea vizitatorilor. Deoarece nu există conturi de utilizator, nu folosim cookie-uri de autentificare.',
+          'Conținutul site-ului: fotografiile, tarifele și datele de contact sunt încărcate din Firebase, un serviciu Google. Firebase este folosit pentru livrarea conținutului. Deoarece nu există conturi de utilizator, nu folosim cookie-uri de autentificare.',
+          'Măsurare (Firebase Analytics și Performance Monitoring): după ce apăsați „Am înțeles”, Firebase colectează date despre paginile vizitate, timpii de încărcare și sesiuni. Acestea sunt asociate unui identificator anonim, stocat în browser (IndexedDB și cookie-uri Google Analytics, precum _ga), și sunt procesate de Google pentru a înțelege cum este folosit site-ul. Fără acordul dumneavoastră, aceste instrumente nu pornesc.',
         ],
       },
       {
@@ -29,7 +30,7 @@ export const COOKIES: Record<Locale, LegalDocument> = {
         paragraphs: [
           'Funcționale: preferința de limbă descrisă mai sus.',
           'De la terți: harta Google din pagina Contact.',
-          'Analitice și de marketing: în prezent, site-ul nu folosește instrumente de analiză sau de publicitate. Dacă acest lucru se schimbă, politica va fi actualizată și, unde este necesar, vă vom cere consimțământul înainte.',
+          'Analitice: Firebase Analytics și Performance Monitoring, pornite doar după ce apăsați „Am înțeles”. Nu folosim instrumente de publicitate sau de marketing.',
         ],
       },
       {
@@ -66,7 +67,8 @@ export const COOKIES: Record<Locale, LegalDocument> = {
           'Language preference: the site stores the language you choose (Romanian, English or Hungarian) in your browser local storage, under the key nuvio-locale. This value stays on your device and is not sent to us.',
           'Cookie banner: after you press "Got it", this choice is saved in local storage under the key nuvio-cookie-consent, so the banner does not appear on every visit.',
           'Google Maps: the Contact page shows an embedded Google Maps map. When the map loads, Google may set its own cookies, under its own privacy policy.',
-          'Site content: photos, tariffs and contact details are loaded from Firebase, a Google service. Firebase is used to deliver the content, not to track visitors. Because there are no user accounts, we do not use login cookies.',
+          'Site content: photos, tariffs and contact details are loaded from Firebase, a Google service. Firebase is used to deliver the content. Because there are no user accounts, we do not use login cookies.',
+          'Measurement (Firebase Analytics and Performance Monitoring): after you press "Got it", Firebase collects data about the pages you visit, page load times and sessions. This data is tied to an anonymous identifier stored in your browser (IndexedDB and Google Analytics cookies, such as _ga), and Google processes it to understand how the site is used. Without your consent, these tools do not start.',
         ],
       },
       {
@@ -74,7 +76,7 @@ export const COOKIES: Record<Locale, LegalDocument> = {
         paragraphs: [
           'Functional: the language preference described above.',
           'Third-party: the Google Maps embed on the Contact page.',
-          'Analytics and marketing: the site does not currently use analytics or advertising tools. If this changes, this policy will be updated and, where required, we will ask for your consent first.',
+          'Analytics: Firebase Analytics and Performance Monitoring, started only after you press "Got it". We do not use advertising or marketing tools.',
         ],
       },
       {
@@ -82,6 +84,8 @@ export const COOKIES: Record<Locale, LegalDocument> = {
         paragraphs: [
           'You can delete or block cookies in your browser settings. Each browser has a help section: Google Chrome, Mozilla Firefox, Microsoft Edge and Safari.',
           'If you block third-party cookies, the Google Maps map may not display fully. The language preference can be reset by clearing the site data in your browser or by choosing another language in the menu.',
+          'Withdrawing consent for measurement: clear the site data in your browser. The banner will reappear, and Firebase Analytics and Performance will not start until you accept again.',
+          'Retragerea acordului pentru măsurare: ștergeți datele site-ului din browser. Bannerul va reapărea, iar Firebase Analytics și Performance nu vor porni până la o nouă acceptare.',
         ],
       },
       {
@@ -111,7 +115,8 @@ export const COOKIES: Record<Locale, LegalDocument> = {
           'Nyelvi beállítás: az oldal a kiválasztott nyelvet (román, angol vagy magyar) a böngésző helyi tárolójában tárolja, a nuvio-locale kulcs alatt. Ez az érték az eszközén marad, nem küldjük el nekünk.',
           'Sütisáv: a „Rendben” gomb megnyomása után a választás a helyi tárolóban, a nuvio-cookie-consent kulcs alatt mentődik, hogy a sáv ne jelenjen meg minden látogatáskor.',
           'Google Térkép: a Kapcsolat oldalon egy beágyazott Google Térkép látható. A térkép betöltésekor a Google saját sütiket helyezhet el, a saját adatvédelmi szabályzata szerint.',
-          'Tartalom: a fotók, az árak és az elérhetőségi adatok a Firebase-ből, a Google egyik szolgáltatásából töltődnek be. A Firebase a tartalom kiszolgálására szolgál, nem a látogatók követésére. Mivel nincsenek felhasználói fiókok, bejelentkezési sütiket nem használunk.',
+          'Tartalom: a fotók, az árak és az elérhetőségi adatok a Firebase-ből, a Google egyik szolgáltatásából töltődnek be. A Firebase a tartalom kiszolgálására szolgál. Mivel nincsenek felhasználói fiókok, bejelentkezési sütiket nem használunk.',
+          'Mérés (Firebase Analytics és Performance Monitoring): a „Rendben” gomb megnyomása után a Firebase adatokat gyűjt a megtekintett oldalakról, a betöltési időkről és a munkamenetekről. Ezek egy anonim, a böngészőben tárolt azonosítóhoz kapcsolódnak (IndexedDB és Google Analytics sütik, például _ga), és a Google dolgozza fel őket, hogy megértsük, hogyan használják az oldalt. Hozzájárulása nélkül ezek az eszközök nem indulnak el.',
         ],
       },
       {
@@ -119,7 +124,7 @@ export const COOKIES: Record<Locale, LegalDocument> = {
         paragraphs: [
           'Funkcionális: a fent leírt nyelvi beállítás.',
           'Harmadik féltől származó: a Kapcsolat oldal Google Térképe.',
-          'Elemző és marketing: az oldal jelenleg nem használ elemző vagy hirdetési eszközöket. Ha ez megváltozik, a szabályzatot frissítjük, és szükség esetén előzetesen kérjük a hozzájárulását.',
+          'Elemző: a Firebase Analytics és a Performance Monitoring, csak a „Rendben” gomb megnyomása után. Hirdetési vagy marketing eszközöket nem használunk.',
         ],
       },
       {
@@ -127,6 +132,7 @@ export const COOKIES: Record<Locale, LegalDocument> = {
         paragraphs: [
           'A sütiket a böngésző beállításaiban törölheti vagy letilthatja. Minden böngészőnek van súgó része: Google Chrome, Mozilla Firefox, Microsoft Edge és Safari.',
           'Ha letiltja a harmadik féltől származó sütiket, a Google Térkép nem biztos, hogy teljesen megjelenik. A nyelvi beállítás a böngésző oldaladatainak törlésével vagy másik nyelv választásával állítható vissza.',
+          'A hozzájárulás visszavonása: törölje az oldal adatait a böngészőben. A sáv ismét megjelenik, a mérőeszközök pedig csak új elfogadás után indulnak el.',
         ],
       },
       {
